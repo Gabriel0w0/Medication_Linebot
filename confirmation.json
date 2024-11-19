@@ -1,0 +1,90 @@
+{
+  "type": "bubble",
+  "size": "kilo",
+  "hero": {
+    "type": "image",
+    "url": "https://segaplaza.jp/images-v2/goods/120396_70ab23/large/120396_01.webp",
+    "size": "full",
+    "aspectRatio": "20:13",
+    "aspectMode": "cover"
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "text",
+        "text": "選擇時段或是取消?",
+        "weight": "bold",
+        "size": "lg",
+        "align": "center"
+      }
+    ]
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "spacing": "sm",
+    "contents": [
+      {
+        "type": "box",
+        "layout": "horizontal",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "早餐",
+              "text": "早餐"
+            },
+            "flex": 1,
+            "style": "primary",
+            "color": "#8CEA00",
+            "offsetTop": "none"
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "午餐",
+              "text": "午餐"
+            },
+            "flex": 1,
+            "style": "primary",
+            "color": "#E1E100"
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "晚餐",
+              "text": "晚餐"
+            },
+            "flex": 1,
+            "style": "primary",
+            "color": "#0066CC"
+          }
+        ],
+        "margin": "sm"
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "postback",
+              "label": "取消",
+              "data": "bt_cancel",
+              "displayText": "取消"
+            },
+            "style": "link",
+            "margin": "sm"
+          }
+        ]
+      }
+    ],
+    "flex": 0
+  }
+}

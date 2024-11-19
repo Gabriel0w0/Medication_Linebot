@@ -1,0 +1,37 @@
+[
+    {
+        "eng_drug_name": "DEPAKINE",
+        "zh_drug_name": "帝拔癲",
+        "indications": "治療癲癇症與緩解情緒不適",
+        "usage":"本藥物為管制用藥，請參考醫師處方籤",
+        "other_info":"其他資訊請參考:https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC014899%E8%99%9F"
+    },
+    {
+        "eng_drug_name": "ZOLOFT TAB",
+        "zh_drug_name": "樂復得",
+        "indications": "治療鬱症、強迫症、PTSD(創傷後壓力症候群)、恐慌症等情緒不適症狀",
+        "usage":"本藥物為管制用藥，請參考醫師處方籤",
+        "other_info":"其他資訊請參考:https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024368%E8%99%9F"
+    },
+    {
+        "eng_drug_name": "SECORIN CAP",
+        "zh_drug_name": "益可寧膠囊",
+        "indications": "治療焦慮狀況",
+        "usage":"建議用量:成人每天10-20mg，每日服用3次;本藥物為管制用藥，詳細請參考醫師處方籤",
+        "other_info":"其他資訊請參考:https://mcp.fda.gov.tw/insert/pdfcasefile/i_ed7c48cf-ba6a-4158-bbe4-32045f12bf25"
+    },
+    {
+        "eng_drug_name": "CADUET",
+        "zh_drug_name": "脂脈優",
+        "indications": "治療有高血壓和高血脂等異常，使心血管危險增加的病人",
+        "usage":"建議用量:每日服用 1 次;本藥物為管制用藥，詳細請參考醫師處方籤",
+        "other_info":"其他資訊請參考:https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024390%E8%99%9F"
+    },
+    {
+        "eng_drug_name": "PROPRANOLOL",
+        "zh_drug_name": "'優良'心律整錠",
+        "indications": "治療狹心症、不整律（上心室性不整律、心室性心搏過速）、原發性及腎性高血壓、偏頭痛、控制原發性震顛、控制焦慮性心搏過速、甲狀腺毒症的輔助劑、親鉻細胞瘤",
+        "usage":"根據不同症狀有不同用量;本藥物為管制用藥，詳細請參考醫師處方籤",
+        "other_info":"其他資訊請參考:https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC018249%E8%99%9F"        
+    }
+]

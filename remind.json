@@ -1,0 +1,140 @@
+{
+  "type": "carousel",
+  "contents": [
+    {
+      "type": "bubble",
+      "size": "micro",
+      "hero": {
+        "type": "image",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG0YsE_2D9QIiM2-fs6_dZ8BOJcqJl9ev5u4AEUEfiyG1afwleCRfLUNbt1pwzpVd0TrPPhEYN5_nr-SzwcyRpbs9nF3dw4iZh7wXNIarhgUjL0f61R749GyxiFLUrjkZSf6p-pkDfFf4V/s800/food_toast.png",
+        "size": "full",
+        "aspectMode": "cover",
+        "aspectRatio": "320:213"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "早餐",
+            "weight": "bold",
+            "size": "sm",
+            "wrap": true,
+            "align": "center"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "button",
+                "action": {
+                  "type": "datetimepicker",
+                  "label": "設定時間",
+                  "mode": "time",
+                  "initial": "08:00",
+                  "data": "breakfast"
+                },
+                "height": "sm",
+                "style": "primary"
+              }
+            ]
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "13px"
+      }
+    },
+    {
+      "type": "bubble",
+      "size": "micro",
+      "hero": {
+        "type": "image",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinbtWl_invGcaD5IoAXOJlwNcjhnuDIlIUUOfhjrAN860_t3bbPCgWMDCVoQ4juFwdjbRFKnayzCoDMXWEh8p7lC4zvcLlebMIh22MlwMzhPbiSZ4NqIj4vYnFTKtD0u94Qaezkd7YRhZ_/s800/food_okosama_lunch.png",
+        "size": "full",
+        "aspectMode": "cover",
+        "aspectRatio": "320:213"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "午餐",
+            "weight": "bold",
+            "size": "sm",
+            "wrap": true,
+            "align": "center"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "button",
+                "action": {
+                  "type": "datetimepicker",
+                  "label": "設定時間",
+                  "data": "lunch",
+                  "mode": "time",
+                  "initial": "12:00"
+                },
+                "height": "sm",
+                "style": "primary"
+              }
+            ]
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "13px"
+      }
+    },
+    {
+      "type": "bubble",
+      "size": "micro",
+      "hero": {
+        "type": "image",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRksC5BptofSNheVVuyQhbEnLQD14yD824zNXOoyYNyylfC3oh0ruCjdPPbHb80Kl_I2nhx9xmOx_vS4liFl9tKpEDJLZjf2rHiV0662EzA8DQkPqL_gTz9UPjImIvAnUqix2iwlH8PSxD/s800/food_moritsuke_good.png",
+        "size": "full",
+        "aspectMode": "cover",
+        "aspectRatio": "320:213"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "text",
+            "text": "晚餐",
+            "weight": "bold",
+            "size": "sm",
+            "wrap": true,
+            "align": "center"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "button",
+                "action": {
+                  "type": "datetimepicker",
+                  "label": "設定時間",
+                  "data": "dinner",
+                  "mode": "time",
+                  "initial": "18:00"
+                },
+                "height": "sm",
+                "style": "primary"
+              }
+            ]
+          }
+        ],
+        "spacing": "sm",
+        "paddingAll": "13px"
+      }
+    }
+  ]
+}
