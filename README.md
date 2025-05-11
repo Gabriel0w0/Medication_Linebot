@@ -1,2 +1,9 @@
-# medication_Linebot
-A simple drug identification program that responds to users through Line bot.
+# 藥單識別與用藥管理 Line Bot
+**一個簡單的藥單資訊識別及用藥管理程式，透過 Line bot 回應用戶。**
+
+## 主要功能
+1. 提供簡易的藥袋資訊識別功能
+2. 提供簡易的日常用藥提醒、紀錄查詢
+3. 提供連結到OpenFDA資料庫進行藥物查詢
+
+## 如何使用
